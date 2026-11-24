@@ -106,4 +106,5 @@ const animeData = [
   { title: "Приоритет чудо-яйца", titleEn: "Wonder Egg Priority", cover: "images/yaica.jpg", rating: 4 },
   { title: "Бездомный бог", titleEn: "Noragami", cover: "images/bog.jpg", rating: 4 },
   { title: "Слова пузырятся подобно газировке", titleEn: "Words Bubble Up Like Soda Pop", cover: "images/sider.jpg", rating: 3.5 },
+  { title: "Рыцарь-вампир", titleEn: "Vampire Knight", cover: "images/vampir.jpg", rating: 5 },
 ];
