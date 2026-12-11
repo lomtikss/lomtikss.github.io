@@ -107,4 +107,5 @@ const animeData = [
   { title: "Бездомный бог", titleEn: "Noragami", cover: "images/bog.jpg", rating: 4 },
   { title: "Слова пузырятся подобно газировке", titleEn: "Words Bubble Up Like Soda Pop", cover: "images/sider.jpg", rating: 3.5 },
   { title: "Рыцарь-вампир", titleEn: "Vampire Knight", cover: "images/vampir.jpg", rating: 5 },
+  { title: "Ре:Зеро", titleEn: "Re:Zero", cover: "images/rezero.jpg", rating: 3 },
 ];
